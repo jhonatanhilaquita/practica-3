@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: black;
+    border-bottom: 1px solid red;
+    padding: 1.5rem 2rem;
+}
+.header-cont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: red;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+.navbar {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    position: relative;
+    padding: 0.5rem 0;
+}
+.bienvenida {
+    padding: 4rem 2rem;
+    background-color: #111;
+    color: white;
+}
+.bienvenida-cont {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.btext {
+    flex: 1;
+}
+.btext h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: red;
+}
+.btext p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+.cm {
+    display: inline-block;
+    background-color: red;
+    color: black;
+    padding: 1rem; 
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+.bimg {
+    flex: 1;
+    text-align: center;
+}
+.bimg img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.biografia {
+    background-color: black;
+    padding: 3rem;
+}
+.biografia h2 {
+    font-size: 2rem;
+    color: red;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.bio-section {
+    margin: 3rem;
+}
+.bio-section h3 {
+    color: red;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.bio-section p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: white;
+    text-align: justify;
+}
+.discografia {
+    background-color: black;
+    color: white;
+    padding: 3rem;
+}
+.discografia h2 {
+    font-size: 2rem;
+    color: red;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.discografia-table {
+    width: 100%;
+    background-color: black;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.discografia-table th {
+    background-color: red;
+    color: black;
+    padding: 1rem;
+    text-align: left;
+    font-size: 1.2rem;
+}
+.discografia-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #333;
+    vertical-align: top;
+}
+.portada-placeholder {
+    display: flex;  
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+}
+.galeria {
+    background-color: black;
+    color: white;
+    padding: 2rem;
+}
+.galeria-cont {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.galeria h1 {
+    color: red;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.galr {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+.videos {
+    background-color: black;
+    color: white;
+    padding: 2rem;
+}
+.videos h2 {
+    color: red;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.videosl {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.videoc {
+    background-color: #111111;
+    padding: 1rem;
+    width: 280px;
+    border-radius: 8px;
+}
+.videot {
+    background-color: #222;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+}
+.videoc h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+}
+.videoc p {
+    color: white;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+.imgv {
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+}
+.noticia {
+    background-color: #111111;
+    padding: 1rem;
+    width: 400px;
+    border-radius: 8px;
+}
+.noticia h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.6rem;
+}
+.noticia p {
+    color: white;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background: black;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 6px;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #777;
+}
+footer{
+    text-align: Right;
+    color: rgb(44, 44, 44);
+    background-color: black;
+    margin: 5px;
+    height: auto;
+    width: auto;
+}
